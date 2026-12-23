@@ -2,7 +2,7 @@
 
 Attendance app for Printworx staff. This folder only holds the app file to download.
 
-**Download:** [TimeClock.apk (latest)](https://github.com/unmeshkamble/timeclock-download/releases/latest/download/TimeClock.apk)
+**Download:** [TimeClock.apk (latest)](https://github.com/unmeshkamble/timeclock-download/raw/main/TimeClock.apk)
 or scan the QR on https://timeclock-centre.web.app
 
 ## Install
